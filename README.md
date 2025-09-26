@@ -2,8 +2,7 @@ AI Hand Gesture Virtual Mouse
 
 A Python-based computer vision application that transforms hand gestures into precise mouse and keyboard commands. It uses MediaPipe for accurate, real-time hand tracking and PyAutoGUI to control the desktop cursor, eliminating the need for a physical mouse.
 
-✨ Key Features & Technical Bullet Points (README Section)
-Use these bullet points in the "Features" or "Technical Details" section of your GitHub README:
+✨ Key Features & Technical 
 
 Real-Time Hand Tracking: Utilizes mediapipe's sophisticated hand landmark model to accurately detect and track 21 key points on the user's hand in real-time.
 
